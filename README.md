@@ -8,6 +8,11 @@ We are happy to announce that the paper is accepted at the CVSports workshop at 
 
 We are even more happy to announce that we won the CVSports best paper award! 😁 
 
+
+## News
+A follow-up paper was presented at WACV 2026: "Uplifting Table Tennis: A Robust, Real-World Application for 3D Trajectory and Spin Estimation". For any applications, please use this [code](https://github.com/KieDani/UpliftingTableTennis).
+
+
 ## Preparation
 You can download the data and the trained models [here](https://mediastore.rz.uni-augsburg.de/get/GefuOVBcA7/). 
 Extact the data.
